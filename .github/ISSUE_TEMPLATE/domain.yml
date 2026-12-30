@@ -1,0 +1,31 @@
+name: Add or remove a site / Добавяне или премахване на сайт
+description: Report a gambling site that is missing or a site that is wrongly blocked
+title: "[site] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please don't include personal details.
+        Този сигнал е публичен. Моля, не споделяйте лични данни.
+  - type: dropdown
+    id: action
+    attributes:
+      label: Request / Искане
+      options:
+        - Add / Добавяне
+        - Remove (wrongly blocked) / Премахване (грешно блокиран)
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain / Домейн
+      description: Without https:// and without a referral link
+      placeholder: example.bg
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source / Източник
+      description: A public page that shows what the site is

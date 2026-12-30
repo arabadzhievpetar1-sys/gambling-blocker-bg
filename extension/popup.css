@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; --line: light-dark(#c9cfcc, #4a524f); --accent: light-dark(#0b5d4a, #7fd6bd); --on: light-dark(#fff, #0c1f1a); }
+[hidden] { display: none !important; }
+body { width: 320px; margin: 0; font: 15px/1.45 system-ui, sans-serif; }
+main, section { padding: 16px; }
+section { border-top: 1px solid var(--line); }
+h1 { font-size: 20px; margin: 0 0 8px; }
+h2 { font-size: 15px; margin: 0 0 6px; }
+p { margin: 0 0 12px; }
+label { display: block; margin-bottom: 6px; }
+.row { display: flex; gap: 8px; margin-bottom: 12px; }
+select { flex: 1; }
+select, button { font: inherit; min-height: 40px; padding: 0 12px; border: 1px solid var(--line); border-radius: 6px; }
+button { background: var(--accent); color: var(--on); border-color: var(--accent); cursor: pointer; }
+button.plain { background: transparent; color: inherit; border-color: var(--line); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+a { color: var(--accent); }
+.note { margin: 12px 0 0; }

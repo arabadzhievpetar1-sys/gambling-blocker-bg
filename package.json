@@ -1,0 +1,14 @@
+{
+  "name": "gambling-blocker-bg",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, open-source gambling blocker focused on Bulgaria",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test"
+  }
+}

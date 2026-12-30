@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "version": "0.1.0",
+  "default_locale": "en",
+  "permissions": ["declarativeNetRequest", "storage"],
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "gambling", "enabled": true, "path": "rules.json" }]
+  },
+  "action": { "default_popup": "popup.html" },
+  "browser_specific_settings": {
+    "gecko": { "id": "gambling-blocker-bg@arabadzhievpetar1-sys.github.io", "strict_min_version": "121.0" }
+  }
+}

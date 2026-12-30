@@ -1,0 +1,74 @@
+{
+  "name": {
+    "message": "Gambling Blocker BG"
+  },
+  "description": {
+    "message": "Blocks gambling websites in this browser. Free, open source, no account and no tracking."
+  },
+  "statusOn": {
+    "message": "Blocking is on"
+  },
+  "statusOff": {
+    "message": "Blocking is off"
+  },
+  "lockedUntil": {
+    "message": "Locked until"
+  },
+  "choose": {
+    "message": "Lock the block for"
+  },
+  "d1": {
+    "message": "24 hours"
+  },
+  "d7": {
+    "message": "7 days"
+  },
+  "d30": {
+    "message": "30 days"
+  },
+  "d182": {
+    "message": "6 months"
+  },
+  "d365": {
+    "message": "1 year"
+  },
+  "lock": {
+    "message": "Start"
+  },
+  "extend": {
+    "message": "Extend"
+  },
+  "confirm": {
+    "message": "You will not be able to turn blocking off here before this date:"
+  },
+  "yes": {
+    "message": "Yes, lock it"
+  },
+  "no": {
+    "message": "Cancel"
+  },
+  "turnOn": {
+    "message": "Turn blocking on"
+  },
+  "turnOff": {
+    "message": "Turn blocking off"
+  },
+  "private": {
+    "message": "Private windows are not covered. Allow this extension in private windows in your browser's extension settings."
+  },
+  "help": {
+    "message": "Talk to someone"
+  },
+  "helpline": {
+    "message": "National drugs, alcohol and gambling helpline"
+  },
+  "hours": {
+    "message": "Working days. Your operator's rate applies."
+  },
+  "register": {
+    "message": "National self-exclusion register (NRA)"
+  },
+  "limits": {
+    "message": "This covers one browser and a short list of sites. It is an aid, not treatment."
+  }
+}
